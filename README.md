@@ -62,8 +62,7 @@ OnlineVotingSystem/
 │   ├── result.php
 │   └── logout.php
 │
-├── database/
-│   └── online_voting.sql
+├──voting.sql
 │
 ├── index.php
 └── README.md
