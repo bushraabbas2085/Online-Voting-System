@@ -1,0 +1,64 @@
+body{
+    
+    background-color: rgb(128, 128, 222);
+}
+#headersection{
+    padding: 10px;
+}
+#headersection h1{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+input{
+    padding: 10px;
+    border-radius: 5px;
+}
+#dropbox{
+    padding: 10px;
+    border-radius: 5px ;
+    width: 16%;
+}
+#loginbtn{
+    padding: 5px;
+    border-radius: 5px ;
+    font-size:15px ;
+    background-color: rgb(4, 109, 190);
+    color: aliceblue;
+    
+}
+#addresspart{
+    width: 31%;
+}
+#imgpart{
+    border: 1px solid black;
+    border-radius: 5px ;
+    padding: 10px;
+    width: 33%;
+}
+#rolepart{
+    border: 1px solid black;
+    border-radius: 5px;
+    padding: 10px;
+    width: 33%;
+}
+#rolepart select{
+    border-radius: 5px solid black;
+    padding: 10px;
+}
+#backbtn{
+    padding: 5px;
+    border-radius: 5px ;
+    font-size:15px ;
+    background-color: rgb(4, 109, 190);
+    color: aliceblue;
+    float: left;
+    margin: 15px;
+}
+#logoutbtn{
+    padding: 5px;
+    border-radius: 5px ;
+    font-size:15px ;
+    background-color: rgb(4, 109, 190);
+    color: aliceblue;
+    float: right;
+    margin: 15px;
+}

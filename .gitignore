@@ -1,0 +1,21 @@
+# XAMPP files
+xampp/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Cache
+.cache/
+
+# Environment variables
+.env
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Temporary files
+*.tmp
