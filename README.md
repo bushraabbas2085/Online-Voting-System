@@ -82,7 +82,7 @@ Start
 ### 2. Clone Repository
 
 ```
-git clone https://github.com/yourusername/Online-Voting-System.git
+git clone https://github.com/bushraabbas2085/Online-Voting-System.git
 ```
 
 ### 3. Move Project
